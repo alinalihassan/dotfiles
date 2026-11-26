@@ -8,11 +8,12 @@ defaults:
 link:
   ~/.gitconfig: git/.gitconfig
   ~/.gitignore_global: git/.gitignore_global
+  ~/.hushlogin: hushlogin/.hushlogin
   ~/.config/git/delta/tokyonight_night.gitconfig: git/extra/delta/tokyonight_night.gitconfig
   ~/.config/nvim: nvim
   ~/.config/fish: fish
   ~/.config/bat: bat
-  ~/.config/ghostty: ghostty
+  ~/.config/rex: rex
   ~/.config/opencode: opencode
   ~/.config/lazygit/config.yml: lazygit/config.yml
   ~/.mackup.cfg: mackup/mackup.cfg

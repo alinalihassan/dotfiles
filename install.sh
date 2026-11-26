@@ -154,27 +154,6 @@ else
   fi
 fi
 
-echo "Setting up: ~/.config/ghostty -> ghostty"
-if [ ! -e "$ROOT"/ghostty ]; then
-  echo "  ✗ Error: Source does not exist: ghostty"
-  exit 1
-fi
-if [ -L "$HOME/.config/ghostty" ] && [ "$(readlink "$HOME/.config/ghostty")" = "$ROOT"/ghostty ]; then
-  echo "  ✓ Already linked ~/.config/ghostty"
-else
-  if [ "$DRY_RUN" = true ]; then
-    echo "  [dry-run] would link ~/.config/ghostty -> ghostty"
-  else
-    mkdir -p "$(dirname "$HOME/.config/ghostty")"
-    if [ -e "$HOME/.config/ghostty" ] || [ -L "$HOME/.config/ghostty" ]; then
-      echo "  Removing existing: ~/.config/ghostty"
-      rm -rf "$HOME/.config/ghostty"
-    fi
-    ln -s "$ROOT"/ghostty "$HOME/.config/ghostty"
-    echo "  ✓ Linked ~/.config/ghostty"
-  fi
-fi
-
 echo "Setting up: ~/.config/opencode -> opencode"
 if [ ! -e "$ROOT"/opencode ]; then
   echo "  ✗ Error: Source does not exist: opencode"
@@ -193,6 +172,48 @@ else
     fi
     ln -s "$ROOT"/opencode "$HOME/.config/opencode"
     echo "  ✓ Linked ~/.config/opencode"
+  fi
+fi
+
+echo "Setting up: ~/.hushlogin -> hushlogin/.hushlogin"
+if [ ! -e "$ROOT"/hushlogin/.hushlogin ]; then
+  echo "  ✗ Error: Source does not exist: hushlogin/.hushlogin"
+  exit 1
+fi
+if [ -L "$HOME/.hushlogin" ] && [ "$(readlink "$HOME/.hushlogin")" = "$ROOT"/hushlogin/.hushlogin ]; then
+  echo "  ✓ Already linked ~/.hushlogin"
+else
+  if [ "$DRY_RUN" = true ]; then
+    echo "  [dry-run] would link ~/.hushlogin -> hushlogin/.hushlogin"
+  else
+    mkdir -p "$(dirname "$HOME/.hushlogin")"
+    if [ -e "$HOME/.hushlogin" ] || [ -L "$HOME/.hushlogin" ]; then
+      echo "  Removing existing: ~/.hushlogin"
+      rm -rf "$HOME/.hushlogin"
+    fi
+    ln -s "$ROOT"/hushlogin/.hushlogin "$HOME/.hushlogin"
+    echo "  ✓ Linked ~/.hushlogin"
+  fi
+fi
+
+echo "Setting up: ~/.config/rex -> rex"
+if [ ! -e "$ROOT"/rex ]; then
+  echo "  ✗ Error: Source does not exist: rex"
+  exit 1
+fi
+if [ -L "$HOME/.config/rex" ] && [ "$(readlink "$HOME/.config/rex")" = "$ROOT"/rex ]; then
+  echo "  ✓ Already linked ~/.config/rex"
+else
+  if [ "$DRY_RUN" = true ]; then
+    echo "  [dry-run] would link ~/.config/rex -> rex"
+  else
+    mkdir -p "$(dirname "$HOME/.config/rex")"
+    if [ -e "$HOME/.config/rex" ] || [ -L "$HOME/.config/rex" ]; then
+      echo "  Removing existing: ~/.config/rex"
+      rm -rf "$HOME/.config/rex"
+    fi
+    ln -s "$ROOT"/rex "$HOME/.config/rex"
+    echo "  ✓ Linked ~/.config/rex"
   fi
 fi
 

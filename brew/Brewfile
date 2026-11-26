@@ -22,7 +22,6 @@ brew "oven-sh/bun/bun" # Bun
 brew "hyperfine" # Benchmarking tool
 brew "fish" # Shell
 brew "fisher" # Package manager for Fish shell
-# brew "tmux" # Terminal Multiplexer (optional, using ghostty)
 # brew "httpie" # HTTP CLI Client
 brew "duf" # Disk Usage Utility - 'df' alternative
 brew "git-delta" # Better diff tool
@@ -56,7 +55,8 @@ cask "whatsapp"
 
 # Development
 cask "cursor" # AI IDE of choice
-cask "ghostty" # Best Terminal, doesn't have a session manager yet
+cask "claude-code" # Anthropic's AI coding agent CLI
+cask "t3-code" # Minimal GUI for AI code agents
 cask "orbstack" # Docker Desktop alternative with excellent Mac support
 
 # Fonts

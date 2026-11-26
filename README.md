@@ -70,15 +70,17 @@ Preview what the installer would do without making changes:
 | `brew/` | Homebrew package list (Brewfile) |
 | `fish/` | Fish shell configuration (plugins and completions are installed, not committed) |
 | `git/` | Git configuration with delta |
-| `ghostty/` | Terminal emulator configuration |
+| `ghostty/` | Ghostty config, kept as a backup (not linked) |
 | `lazygit/` | LazyGit UI for git operations |
 | `mackup/` | Mackup config + GUI app prefs (macOS) |
 | `nvim/` | Neovim editor configuration |
 | `opencode/` | OpenCode CLI configuration |
+| `hushlogin/` | Empty `.hushlogin` file that hides the "Last login" banner in new terminals |
+| `rex/` | Rex terminal multiplexer keybindings |
 
 ### Mackup (macOS GUI settings)
 
-DotBash/Dotbot manage text configs (fish, nvim, git, ghostty, …). Mackup covers **GUI / plist prefs**. Backups live in the private submodule [`mackup/store`](https://github.com/alinalihassan/mackup-store).
+DotBash/Dotbot manage text configs (fish, nvim, git, …). Mackup covers **GUI / plist prefs**. Backups live in the private submodule [`mackup/store`](https://github.com/alinalihassan/mackup-store).
 
 ```bash
 # First-time / new Mac (needs access to the private store repo)

@@ -28,30 +28,6 @@
 |--------|----------|
 | Open 1Password Quickview | Opt + Space |
 
-## Ghostty
-
-All keybindings are found in Ghostty's [config](ghostty/config)
-
-### Tab Management
-
-| Action | Shortcut |
-|--------|----------|
-| New Tab | ⌘ + t |
-| Cycle Next Tabs | Ctrl + Tab |
-| Cycle Previous Tabs | Ctrl + Shift + Tab |
-| Open (Number) Tab | ⌘ + Number |
-
-### Splits
-
-| Action | Shortcut |
-|--------|----------|
-| New Horizontal Split | ⌘ + \ |
-| New Vertical Split | ⌘ + - |
-| Move to split | ⌘ + hjkl |
-| Move to split | ⌘ + ←↑→↓ |
-| Resize Split in Direction | ⌘ + Shift + hjkl |
-| Resize Split in Direction | ⌘ + Shift + ←↑→↓ |
-
 ### Other
 
 | Action | Shortcut |

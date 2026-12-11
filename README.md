@@ -70,13 +70,12 @@ Preview what the installer would do without making changes:
 | `brew/` | Homebrew package list (Brewfile) |
 | `fish/` | Fish shell configuration (plugins and completions are installed, not committed) |
 | `git/` | Git configuration with delta |
-| `ghostty/` | Ghostty config, kept as a backup (not linked) |
 | `lazygit/` | LazyGit UI for git operations |
 | `mackup/` | Mackup config + GUI app prefs (macOS) |
 | `nvim/` | Neovim editor configuration |
 | `opencode/` | OpenCode CLI configuration |
 | `hushlogin/` | Empty `.hushlogin` file that hides the "Last login" banner in new terminals |
-| `rex/` | Rex terminal multiplexer keybindings |
+| `rex/` | Rex terminal multiplexer configuration (keybindings, settings) |
 
 ### Mackup (macOS GUI settings)
 

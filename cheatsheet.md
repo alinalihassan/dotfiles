@@ -28,13 +28,46 @@
 |--------|----------|
 | Open 1Password Quickview | Opt + Space |
 
+## Rex
+
+All keybindings are found in Rex's [config](rex/) (`keybinds.lua` for custom ones, `default-keybinds.lua` for the defaults)
+
+### Tabs & Sessions
+
+| Action | Shortcut |
+|--------|----------|
+| New Tab | ⌘ + t |
+| Close Tab | ⌘ + Opt + w |
+| Cycle Next Tabs | Ctrl + Tab |
+| Cycle Previous Tabs | Ctrl + Shift + Tab |
+| Open (Number) Tab | ⌘ + Number |
+| New Session | ⌘ + Shift + n |
+| Switch Session | ⌘ + k |
+
+### Panes
+
+| Action | Shortcut |
+|--------|----------|
+| Split Right | ⌘ + Shift + \ |
+| Split Down | ⌘ + Shift + - |
+| Auto Split | ⌘ + Enter |
+| Move to pane | ⌘ + Shift + hjkl |
+| Next / Previous pane | ⌘ + ] / ⌘ + [ |
+| Resize pane in direction | ⌘ + Ctrl + hjkl |
+| Move pane | ⌘ + Opt + Shift + ←↑→↓ |
+| Zoom pane | ⌘ + Shift + Enter |
+| Float pane | ⌘ + Opt + Enter |
+| Go to pane | ⌘ + p |
+
 ### Other
 
 | Action | Shortcut |
 |--------|----------|
-| Clear screen | Ctrl + l |
-| Reload Ghosty Config | ⌘ + r |
-| Close Tab/Surface | ⌘ + w |
+| Command Palette | ⌘ + Shift + p |
+| Reload Rex Config | ⌘ + Shift + r |
+| Toggle Sidebar | ⌘ + s |
+| Find | ⌘ + f |
+| Apply Settings (`settings.lua`) | Command Palette → "Apply Settings" |
 
 ## Shell
 

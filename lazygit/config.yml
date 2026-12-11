@@ -36,9 +36,9 @@ git:
   parseEmoji: true
   log:
     showGraph: 'always'
-  pagers:
+  diffRenderers:
     - colorArg: always
-      pager: delta --paging=never
+      command: delta --paging=never
 os:
   openLink: open "$(echo {{link}} | sed 's/%2F/\//g')"
   editPreset: 'nvim'
